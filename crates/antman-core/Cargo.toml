@@ -1,0 +1,9 @@
+[package]
+name = "antman-core"
+version = "0.1.0"  
+description = "AntMan core runtime for secure microVM management"
+edition = "2021"
+
+[dependencies]
+log = "0.4"
+anyhow = "1.0"

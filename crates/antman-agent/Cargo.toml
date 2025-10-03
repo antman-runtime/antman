@@ -1,0 +1,13 @@
+[package]
+name = "antman-agent"  
+version = "0.1.0"
+description = "AntMan node agent for advanced management features"
+edition = "2021"
+
+[[bin]]
+name = "antman-agent"
+path = "src/main.rs"
+
+[dependencies]
+log = "0.4"
+anyhow = "1.0"
